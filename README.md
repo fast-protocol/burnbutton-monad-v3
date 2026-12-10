@@ -22,4 +22,4 @@ Battle-tested v2.0 deployment: [burnbutton.xyz](https://burnbutton.xyz)
 
 ## 🧪 Monad Testnet Deployment (v3.0)
 * **Network:** Monad Testnet (Chain ID: `10143`)
-* **BurnButtonFactoryV3:** [`0x9CF22fBE1d65bBc97cADfeaA1e97a7451B1ccEeC`](https://monadscan.com)
+* **BurnButtonFactoryV3:** [`0x9CF22fBE1d65bBc97cADfeaA1e97a7451B1ccEeC`](https://testnet.monadvision.com/address/0x9CF22fBE1d65bBc97cADfeaA1e97a7451B1ccEeC)
